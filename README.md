@@ -53,14 +53,14 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 ## Toolkit
 
 <p>
-  <a href="https://github.com/78tacos/CANServer"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3D5A73?style=flat-square&logo=cplusplus&logoColor=white"></a>
-  <a href="https://github.com/78tacos/DBCFileViewer"><img alt="Qt" src="https://img.shields.io/badge/Qt-3D5A73?style=flat-square&logo=qt&logoColor=white"></a>
+  <a href="https://github.com/78tacos/CANServer"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3D5A73?style=flat-square&amp;logo=cplusplus&amp;logoColor=white"></a>
+  <a href="https://github.com/78tacos/DBCFileViewer"><img alt="Qt" src="https://img.shields.io/badge/Qt-3D5A73?style=flat-square&amp;logo=qt&amp;logoColor=white"></a>
   <a href="https://github.com/78tacos/uproot"><img alt="C#" src="https://img.shields.io/badge/C%23-3D5A73?style=flat-square"></a>
-  <a href="https://github.com/78tacos/uproot"><img alt=".NET" src="https://img.shields.io/badge/.NET-3D5A73?style=flat-square&logo=dotnet&logoColor=white"></a>
-  <a href="https://github.com/78tacos/cog-locations"><img alt="Python" src="https://img.shields.io/badge/Python-3D5A73?style=flat-square&logo=python&logoColor=white"></a>
-  <a href="https://github.com/78tacos/dns-bench"><img alt="Go" src="https://img.shields.io/badge/Go-3D5A73?style=flat-square&logo=go&logoColor=white"></a>
-  <a href="https://github.com/78tacos/CAN-Dashboard"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3D5A73?style=flat-square&logo=javascript&logoColor=white"></a>
-  <a href="https://github.com/78tacos/shiftledger"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3D5A73?style=flat-square&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/78tacos/uproot"><img alt=".NET" src="https://img.shields.io/badge/.NET-3D5A73?style=flat-square&amp;logo=dotnet&amp;logoColor=white"></a>
+  <a href="https://github.com/78tacos/cog-locations"><img alt="Python" src="https://img.shields.io/badge/Python-3D5A73?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
+  <a href="https://github.com/78tacos/dns-bench"><img alt="Go" src="https://img.shields.io/badge/Go-3D5A73?style=flat-square&amp;logo=go&amp;logoColor=white"></a>
+  <a href="https://github.com/78tacos/CAN-Dashboard"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-3D5A73?style=flat-square&amp;logo=javascript&amp;logoColor=white"></a>
+  <a href="https://github.com/78tacos/shiftledger"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3D5A73?style=flat-square&amp;logo=typescript&amp;logoColor=white"></a>
 </p>
 
 Each badge links to a repository that uses that stack. AZ-104 stays in the introduction: it is still exam study.
