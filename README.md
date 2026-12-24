@@ -4,7 +4,7 @@
 
 <img src="assets/rule.svg" alt="" width="100%">
 
-My background is in both computer science and IT, including IT work at LCMS Foundation. The public projects are vehicle-network tools and Windows utilities.
+My background is in both computer science and IT, including IT work at LCMS Foundation. The public projects are vehicle-network tools, Windows utilities, and finance and data analytics projects.
 
 I am studying for Microsoft AZ-104. That exam is in progress, and I am not certified.
 
@@ -24,7 +24,7 @@ The repository describes it as a learning project: not certified or flight softw
 
 ## Selected work
 
-CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an electric train. uproot and Corral are the Windows tools from the IT side. dns-bench measures DNS resolvers. cog-locations keeps a public directory up to date.
+CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an electric train. uproot and Corral are the Windows tools from the IT side. dns-bench measures DNS resolvers. cog-locations keeps a public directory up to date. Four Python finance and data analytics projects run on bundled synthetic data.
 
 ### Vehicle networks
 
@@ -50,6 +50,16 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 
 **[cog-locations](https://github.com/78tacos/cog-locations)** — Map and printable directory of Church of God congregations across all 50 states, built because the official locator was hard to search. A Python script downloads the locator pages, parses them, and geocodes addresses. GitHub Actions refreshes the data monthly. [Live map](https://78tacos.github.io/cog-locations/).
 
+### Finance and data analytics
+
+**[personal-finance-dashboard](https://github.com/78tacos/personal-finance-dashboard)** — Python dashboard and CLI that imports transaction CSVs, categorizes spending with editable rules stored in SQLite, and shows monthly trends, net worth across accounts, recurring charges, and budget versus actual. It exports monthly reports as Markdown, HTML, or CSV. v1 runs on bundled synthetic sample data.
+
+**[fraud-detection](https://github.com/78tacos/fraud-detection)** — Python benchmark for credit-card fraud detection on imbalanced transaction data. It compares logistic regression, gradient boosting, an isolation forest, and an autoencoder, reports precision, recall, and PR AUC, and picks a decision threshold by the cost of missed fraud and false alarms. v1 runs on bundled synthetic data.
+
+**[portfolio-tracker](https://github.com/78tacos/portfolio-tracker)** — Python tracker for stock and crypto holdings. It computes returns, volatility, drawdown, and the Sharpe, Sortino, and Calmar ratios, compares the portfolio with a benchmark, simulates rebalancing, and backtests dollar-cost averaging against a lump sum. v1 runs on bundled synthetic prices.
+
+**[credit-risk-scorecard](https://github.com/78tacos/credit-risk-scorecard)** — Python credit risk scorecard in the style of Lending Club. It bins features with weight of evidence, turns a logistic model into a points score, and checks it with measures such as ROC AUC, KS, and PSI. It also gives reason codes for each score, SHAP explanations, and a fairness audit. v1 runs on bundled synthetic loan applications.
+
 ## Toolkit
 
 <p>
@@ -65,7 +75,7 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 
 Each badge links to a repository that uses that stack. AZ-104 stays in the introduction: it is still exam study.
 
-Also in the repositories: Linux, Windows, Docker, Kotlin, PostgreSQL, HTML/CSS, PowerShell, and SocketCAN. CANServer, uproot, Corral, dns-bench, and cog-locations include tests.
+Also in the repositories: Linux, Windows, Docker, Kotlin, PostgreSQL, HTML/CSS, PowerShell, and SocketCAN. CANServer, uproot, Corral, dns-bench, cog-locations, and the four finance and data analytics projects include tests.
 
 ## Outside of code
 
