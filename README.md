@@ -24,7 +24,7 @@ The repository describes it as a learning project: not certified or flight softw
 
 ## Selected work
 
-CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an electric train. uproot and Corral are the Windows tools from the IT side. dns-bench measures DNS resolvers. cog-locations keeps a public directory up to date. Four Python finance and data analytics projects run on bundled synthetic data.
+CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an electric train. Ferry, uproot, and Corral are the Windows tools from the IT side. dns-bench measures DNS resolvers. cog-locations keeps a public directory up to date. Four Python finance and data analytics projects run on bundled synthetic data.
 
 ### Vehicle networks
 
@@ -37,6 +37,8 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 **[CAN-Dashboard](https://github.com/78tacos/CAN-Dashboard)** — Web dashboard for CAN data from an electric train: speed, battery, voltage, current, temperature, fan speed, power, and odometer, using the frame layout in `demo.dbc`, and a map of a Harrisburg–Pittsburgh route. The page can simulate those values. With the WebSocket up, it also applies frames from the bus. On Linux, the server opens SocketCAN `vcan0`.
 
 ### Windows systems
+
+**[Ferry](https://github.com/78tacos/Ferry)** — Moves files, settings, and programs from an old Windows PC to a new one. WPF wizard for a person at the keyboard, and `ferry-cli` for scripted migrations. .NET.
 
 **[uproot](https://github.com/78tacos/uproot)** — Uninstalls a Windows program, then finds what the uninstaller left behind and removes it, with backups and undo. It began as the uninstaller inside WGUpdater. .NET and WPF.
 
@@ -65,7 +67,7 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 <p>
   <a href="https://github.com/78tacos/CANServer"><img alt="C++" src="https://img.shields.io/badge/C%2B%2B-3D5A73?style=flat-square&amp;logo=cplusplus&amp;logoColor=white"></a>
   <a href="https://github.com/78tacos/DBCFileViewer"><img alt="Qt" src="https://img.shields.io/badge/Qt-3D5A73?style=flat-square&amp;logo=qt&amp;logoColor=white"></a>
-  <a href="https://github.com/78tacos/uproot"><img alt="C#" src="https://img.shields.io/badge/C%23-3D5A73?style=flat-square"></a>
+  <a href="https://github.com/78tacos/Ferry"><img alt="C#" src="https://img.shields.io/badge/C%23-3D5A73?style=flat-square"></a>
   <a href="https://github.com/78tacos/uproot"><img alt=".NET" src="https://img.shields.io/badge/.NET-3D5A73?style=flat-square&amp;logo=dotnet&amp;logoColor=white"></a>
   <a href="https://github.com/78tacos/cog-locations"><img alt="Python" src="https://img.shields.io/badge/Python-3D5A73?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
   <a href="https://github.com/78tacos/dns-bench"><img alt="Go" src="https://img.shields.io/badge/Go-3D5A73?style=flat-square&amp;logo=go&amp;logoColor=white"></a>
@@ -75,7 +77,7 @@ CANtrol Center is the SIUE senior capstone. CAN-Dashboard applies CAN to an elec
 
 Each badge links to a repository that uses that stack. AZ-104 stays in the introduction: it is still exam study.
 
-Also in the repositories: Linux, Windows, Docker, Kotlin, PostgreSQL, HTML/CSS, PowerShell, and SocketCAN. CANServer, uproot, Corral, dns-bench, cog-locations, and the four finance and data analytics projects include tests.
+Also in the repositories: Linux, Windows, Docker, Kotlin, PostgreSQL, HTML/CSS, PowerShell, and SocketCAN. CANServer, Ferry, uproot, Corral, dns-bench, cog-locations, and the four finance and data analytics projects include tests.
 
 ## Outside of code
 
